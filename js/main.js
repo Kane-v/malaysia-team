@@ -10,7 +10,7 @@
        - otherwise EMAIL set → form opens the visitor's email app
      ====================================================== */
   const CONTACT = {
-    EMAIL: "",       // e.g. "sales@yourdomain.com"
+    EMAIL: "ai@zentoratrading.com",
     PHONE: "",       // e.g. "+60 12-345 6789"
     WHATSAPP: ""     // digits only with country code, e.g. "60123456789"
   };
