@@ -10,26 +10,28 @@
        - otherwise EMAIL set → form opens the visitor's email app
      ====================================================== */
   const CONTACT = {
-    ADDRESS: "",     // e.g. "No 1, Jalan Example, 50000 Kuala Lumpur, Malaysia"
-    EMAIL: "",       // e.g. "hello@unitedappliance.my"
+    ADDRESS: "D8, Second Floor, CMC Centre, Jalan Midah, Taman Cannaught, 56000 Kuala Lumpur, Wilayah Persekutuan",
+    EMAIL: "adm@unitedappliancemy.com",
     PHONE: "",       // e.g. "+60 3-1234 5678"
     WHATSAPP: "",    // digits only with country code, e.g. "60123456789"
     WEBSITE: "",     // e.g. "unitedappliance.my"
-    REG_NO: ""       // company registration number, shown in the footer
+    REG_NO: "202503332051 (JR0184905-T)"
   };
 
   /* ---------- Chinese translations (English lives in the HTML) ---------- */
   const zh = {
     "nav.about": "品牌",
     "nav.collections": "产品系列",
+    "nav.design": "室内设计",
+    "nav.studio": "设计工具",
     "nav.trade": "商业与项目",
     "nav.experience": "服务体验",
     "nav.contact": "联系我们",
     "nav.cta": "咨询",
 
-    "hero.label": "高端家电贸易 · 马来西亚",
+    "hero.label": "高端家电与室内设计 · 吉隆坡",
     "hero.title": "生活的艺术，<br><em>由精致家电成就。</em>",
-    "hero.sub": "为精致住宅、品味设计师与非凡项目，甄选高端家用电器。",
+    "hero.sub": "甄选高端家电，配合用心的室内设计——为精致住宅、品味设计师与非凡项目而来。",
     "hero.cta1": "探索产品系列",
     "hero.cta2": "索取专属报价 <span aria-hidden=\"true\">→</span>",
     "hero.f1": "烹饪",
@@ -37,10 +39,11 @@
     "hero.f3": "衣物护理",
     "hero.f4": "空调与空气",
     "hero.f5": "小家电",
+    "hero.f6": "室内设计",
 
     "about.label": "关于我们",
     "about.title": "以对待空间的用心，<em>挑选每一件家电。</em>",
-    "about.p1": "United Appliance Malaysia 是一家专注于高端市场的家电贸易公司。我们汇集厨房、洗衣与起居空间的精致家电，为马来西亚的屋主、室内设计师、发展商及酒店集团提供供应。",
+    "about.p1": "United Appliance Trading 是一家位于吉隆坡、专注高端市场的家电公司。我们汇集厨房、洗衣与起居空间的精致家电，并围绕它们设计整个室内空间——服务马来西亚的屋主、设计师、发展商及酒店集团。",
     "about.p2": "每一项推荐都以设计、性能与耐用为准则——让每一件家电都能长久地融入家中。",
     "about.k1t": "甄选",
     "about.k1d": "精挑细选，而非一本产品目录。",
@@ -127,13 +130,83 @@
     "form.t5": "零售商 / 经销商",
     "form.col": "产品系列",
     "form.c6": "全套家电配套",
+    "form.c7": "室内设计",
+
+    "ds.label": "室内设计",
+    "ds.title": "围绕<em>您的生活方式</em>设计室内空间。",
+    "ds.lead": "好的家电，值得匹配的空间。我们的室内设计服务从布局、柜体、材料到灯光，全面规划整个空间——每一件家电从第一张草图起就已妥善安排。",
+    "ds.cta": "试试设计工具",
+    "ds.quote": "“最好的厨房与起居空间，是围绕家电来设计的，而不是事后再硬塞进去。”",
+    "ds.1t": "设计咨询",
+    "ds.1d": "深入了解您的生活方式、品味与预算，可到现场或根据平面图进行。",
+    "ds.2t": "空间规划",
+    "ds.2d": "优化动线、收纳与采光的布局，从一个厨房到整个住宅。",
+    "ds.3t": "厨房与嵌入式设计",
+    "ds.3d": "厨房、衣柜、背景墙与柜体，细节设计让每件家电完美嵌入。",
+    "ds.4t": "3D 效果图",
+    "ds.4d": "逼真的 3D 效果图，动工前就能看到完工后的空间。",
+    "ds.5t": "材料与饰面",
+    "ds.5d": "精选的台面、色彩与五金搭配，以清晰的材料板呈现。",
+    "ds.6t": "家电整合",
+    "ds.6d": "预先规划尺寸、通风与电源，让嵌入式家电平整齐整、运作完美。",
+
+    "st.label": "设计工具",
+    "st.title": "五个步骤，<em>规划您的空间。</em>",
+    "st.lead": "选择空间、风格与家电，您的设计需求书会随之自动生成——可以复制，也可以加入咨询，我们的设计师会接手跟进。",
+    "st.s1": "哪个空间？",
+    "st.s2": "选择风格",
+    "st.s3": "大约面积",
+    "st.s4": "需要的家电",
+    "st.s5": "设计服务",
+    "st.multi": "可多选",
+    "sp.kitchen": "厨房",
+    "sp.living": "客餐厅",
+    "sp.bedroom": "卧室",
+    "sp.laundry": "洗衣房",
+    "sp.home": "全屋",
+    "sty.minimal": "现代简约",
+    "sty.minimal.d": "利落线条、无把手柜体，搭配宁静的中性色调。",
+    "sty.warm": "温暖现代",
+    "sty.warm.d": "天然木材、柔和质感与温暖迎人的色调。",
+    "sty.classic": "经典奢华",
+    "sty.classic.d": "护墙板、石材与黄铜点缀，比例永不过时。",
+    "sty.japandi": "日式北欧",
+    "sty.japandi.d": "日式的宁静遇上北欧的温暖——浅橡木、亚麻与鼠尾草绿。",
+    "sty.industrial": "工业风",
+    "sty.industrial.d": "深色金属、清水混凝土与皮革，个性鲜明的都市风格。",
+    "ar.s": "100 平方尺以下",
+    "ar.m": "100 – 250 平方尺",
+    "ar.l": "250 – 500 平方尺",
+    "ar.xl": "500 平方尺以上",
+    "ap.range": "炉灶一体机",
+    "ap.oven": "嵌入式烤箱",
+    "ap.hob": "电磁炉",
+    "ap.hood": "抽油烟机",
+    "ap.fridge": "嵌入式冰箱",
+    "ap.wine": "恒温酒柜",
+    "ap.dish": "洗碗机",
+    "ap.laundry": "洗衣机与干衣机",
+    "ap.aircon": "冷气",
+    "ap.coffee": "咖啡机",
+    "br.label": "您的设计需求书",
+    "br.title": "设计需求书",
+    "br.style": "风格",
+    "br.space": "空间",
+    "br.area": "面积",
+    "br.apps": "家电",
+    "br.svcs": "服务",
+    "br.none": "未选择",
+    "br.use": "加入我的咨询",
+    "br.copy": "复制需求书",
+    "br.copied": "已复制到剪贴板。",
+    "br.used": "已加入下方的咨询表单。",
     "form.msg": "介绍一下您的空间或项目",
     "form.submit": "发送咨询",
     "form.err": "请填写姓名和电话。",
     "form.okMail": "已打开您的邮件程序，发送邮件即可完成咨询。",
     "form.okWa": "已打开 WhatsApp，发送消息即可完成咨询。",
 
-    "ft.tag": "高端家电贸易 · 马来西亚",
+    "ft.tag": "高端家电与室内设计 · 吉隆坡",
     "ft.rights": "版权所有。",
     "ft.top": "回到顶部 ↑"
   };
@@ -146,7 +219,12 @@
     "ct.web": "Website",
     "form.err": "Please fill in your name and phone number.",
     "form.okMail": "Your email app should now be open — just press send.",
-    "form.okWa": "WhatsApp should now be open — just send the message."
+    "form.okWa": "WhatsApp should now be open — just send the message.",
+    "br.title": "Design brief",
+    "br.style": "Style",
+    "br.none": "None selected",
+    "br.copied": "Copied to your clipboard.",
+    "br.used": "Added to the enquiry form below."
   };
 
   /* ---------- Contact rows from CONTACT ---------- */
@@ -191,6 +269,7 @@
   else if ((navigator.language || "").toLowerCase().startsWith("zh")) lang = "zh";
 
   const t = (key) => (lang === "zh" && zh[key]) || en[key] || key;
+  const langHooks = [];
 
   function applyLang(next) {
     lang = next;
@@ -200,6 +279,7 @@
       if (val !== undefined) el.innerHTML = val;
     });
     try { localStorage.setItem("ua-lang", lang); } catch (e) { /* ignore */ }
+    langHooks.forEach((fn) => fn());
   }
 
   document.getElementById("langToggle").addEventListener("click", () => applyLang(lang === "zh" ? "en" : "zh"));
@@ -294,6 +374,95 @@
     }
     note.classList.add("ok");
   });
+
+  /* ---------- Design Studio planner ---------- */
+  const $ = (id) => document.getElementById(id);
+  const groups = {};
+  document.querySelectorAll(".step-set").forEach((set) => {
+    const multi = set.dataset.mode === "multi";
+    groups[set.dataset.group] = set;
+    set.querySelectorAll(".opt").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (multi) btn.setAttribute("aria-pressed", String(btn.getAttribute("aria-pressed") !== "true"));
+        else set.querySelectorAll(".opt").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        $("briefNote").textContent = "";
+        renderBrief();
+      });
+    });
+  });
+  document.querySelectorAll(".style-opt").forEach((btn) => {
+    const sw = btn.querySelector(".swatches");
+    btn.dataset.colors.split(",").forEach((c) => {
+      const i = document.createElement("i");
+      i.style.background = c;
+      sw.appendChild(i);
+    });
+  });
+
+  const picked = (g) => [...groups[g].querySelectorAll('.opt[aria-pressed="true"]')];
+  const optLabel = (btn) => (btn.querySelector(".st-name") || btn).textContent.trim();
+  const setList = (el, items) => {
+    el.textContent = "";
+    if (items.length) { el.textContent = items.join(" · "); return; }
+    const none = document.createElement("span");
+    none.className = "none";
+    none.textContent = t("br.none");
+    el.appendChild(none);
+  };
+
+  function renderBrief() {
+    const style = picked("style")[0];
+    const colors = style ? style.dataset.colors.split(",") : [];
+    $("briefPalette").querySelectorAll("span").forEach((s, i) => { s.style.background = colors[i] || "transparent"; });
+    $("briefStyle").textContent = style ? optLabel(style) : "";
+    $("briefDesc").textContent = style ? style.querySelector(".st-desc").textContent : "";
+    setList($("briefSpace"), picked("space").map(optLabel));
+    setList($("briefArea"), picked("area").map(optLabel));
+    setList($("briefApps"), picked("appliances").map(optLabel));
+    setList($("briefSvcs"), picked("services").map(optLabel));
+  }
+
+  function briefText() {
+    const line = (key, g) => `${t(key)}: ${picked(g).map(optLabel).join(", ") || t("br.none")}`;
+    return [
+      `${t("br.title")} — United Appliance Trading`,
+      line("br.space", "space"),
+      line("br.style", "style"),
+      line("br.area", "area"),
+      line("br.apps", "appliances"),
+      line("br.svcs", "services")
+    ].join("\n");
+  }
+
+  $("briefCopy").addEventListener("click", async () => {
+    const text = briefText();
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (e) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.cssText = "position:fixed;opacity:0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    $("briefNote").textContent = t("br.copied");
+  });
+
+  if (form.hidden) {
+    $("briefUse").hidden = true;
+  } else {
+    $("briefUse").addEventListener("click", () => {
+      form.elements.message.value = briefText();
+      form.elements.collection.value = "Interior design";
+      $("briefNote").textContent = t("br.used");
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    });
+  }
+
+  langHooks.push(renderBrief, () => { $("briefNote").textContent = ""; });
+  renderBrief();
 
   /* ---------- Footer year ---------- */
   document.getElementById("year").textContent = new Date().getFullYear();
