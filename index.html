@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biru Pangkor | Seafood sales and supply management system</title>
+  <meta name="description" content="Biru Pangkor's management system keeps stock, prices and orders in one place for fresh seafood, live aquatic products and dried goods, retail and wholesale.">
+  <link rel="canonical" href="https://birupangkor.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Biru Pangkor">
+  <meta property="og:description" content="One system for selling seafood, by the kilo or by the carton.">
+  <meta property="og:url" content="https://birupangkor.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=1200&amp;q=80">
+  <meta name="theme-color" content="#0b50c8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;700&amp;family=Sofia+Sans+Condensed:wght@700;800&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Biru Pangkor",
+    "legalName": "BIRU PANGKOR ENTERPRISE",
+    "url": "https://birupangkor.com",
+    "identifier": "202603289488 (JR0197402-K)",
+    "foundingDate": "2026-10-29",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "JC 5142, Jalan Mayang Lestari 1, Taman Mayang Lestari, Lipat Kajang",
+      "addressLocality": "Jasin",
+      "addressRegion": "Melaka",
+      "postalCode": "77000",
+      "addressCountry": "MY"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Biru Pangkor">
+        <svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 14C8 4 20 2 29 12l8-8v20l-8-8C20 26 8 24 2 14Z"/><circle cx="11" cy="12" r="1.9"/></svg>
+        <span>Biru Pangkor</span>
+      </a>
+      <nav data-i18n-label="nav.label" aria-label="Main">
+        <a href="#goods" data-i18n="nav.goods">Goods</a>
+        <a href="#system" data-i18n="nav.system">System</a>
+        <a href="#channels" data-i18n="nav.channels">Retail and wholesale</a>
+        <a href="#company" data-i18n="nav.company">Company</a>
+      </nav>
+      <button class="lang" id="lang" type="button" lang="zh-Hans">中文</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=1800&amp;q=80" alt="Whole fish, crab legs, lobster tail and shellfish laid out on crushed ice" data-i18n-alt="hero.alt">
+      <div class="wrap hero-text">
+        <h1 data-i18n="hero.title">One system for selling seafood, by the kilo or by the carton</h1>
+        <p data-i18n="hero.sub">Biru Pangkor's management system keeps stock, prices and orders in one place for fresh seafood, live aquatic products and dried goods.</p>
+        <a class="button" href="#system" data-i18n="hero.cta">See the system</a>
+      </div>
+
+      <div class="wrap board" id="board" data-mode="retail">
+        <div class="board-switch">
+          <p id="switch-label" data-i18n="board.label">Same stock, two price lists</p>
+          <div class="switch" role="group" aria-labelledby="switch-label">
+            <button type="button" data-set="retail" aria-pressed="true" data-i18n="board.retail">Retail</button>
+            <button type="button" data-set="wholesale" aria-pressed="false" data-i18n="board.wholesale">Wholesale</button>
+          </div>
+          <p class="fine" data-i18n="board.note">Sample prices</p>
+        </div>
+
+        <ul class="tags">
+          <li class="tag">
+            <p class="name" data-i18n="tag.fish">Tenggiri</p><p class="alt" data-i18n="tag.fish2">Spanish mackerel</p>
+            <p class="price retail"><small>RM</small>38<sup>.00</sup><span data-i18n="unit.kg">per kg</span></p>
+            <p class="price wholesale"><small>RM</small>31<sup>.50</sup><span data-i18n="unit.kg">per kg</span></p>
+            <p class="left" data-i18n="tag.fish.left">9.5 kg left</p>
+          </li>
+          <li class="tag">
+            <p class="name" data-i18n="tag.prawn">Udang putih</p><p class="alt" data-i18n="tag.prawn2">White prawns</p>
+            <p class="price retail"><small>RM</small>46<sup>.00</sup><span data-i18n="unit.kg">per kg</span></p>
+            <p class="price wholesale"><small>RM</small>39<sup>.00</sup><span data-i18n="unit.kg">per kg</span></p>
+            <p class="left" data-i18n="tag.prawn.left">42.0 kg left</p>
+          </li>
+          <li class="tag">
+            <p class="name" data-i18n="tag.bilis">Ikan bilis</p><p class="alt" data-i18n="tag.bilis2">Dried anchovies, grade A</p>
+            <p class="price retail"><small>RM</small>24<sup>.00</sup><span data-i18n="unit.pack">per 500 g pack</span></p>
+            <p class="price wholesale"><small>RM</small>410<sup>.00</sup><span data-i18n="unit.carton">per 10 kg carton</span></p>
+            <p class="left" data-i18n="tag.bilis.left">32.0 kg left</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ GOODS ============ -->
+    <section class="wrap section" id="goods">
+      <div class="intro">
+        <h2 data-i18n="goods.title">Three kinds of stock, three sets of rules</h2>
+        <p data-i18n="goods.lead">Fresh fish, live crab and dried shrimp cannot be managed the same way, so the system records each one differently.</p>
+      </div>
+      <div class="goods">
+        <article>
+          <img src="https://images.unsplash.com/photo-1498654200943-1088dd4438ae?w=900&amp;q=80" alt="Whole silver fish piled together" loading="lazy" data-i18n-alt="g1.alt">
+          <h3 data-i18n="g1.t">Fresh seafood</h3>
+          <dl>
+            <div><dt data-i18n="g.sold">Sold by</dt><dd data-i18n="g1.sold">Weight on the scale</dd></div>
+            <div><dt data-i18n="g.tracked">Tracked by</dt><dd data-i18n="g1.tracked">Arrival date and time</dd></div>
+            <div><dt data-i18n="g.watch">Watches for</dt><dd data-i18n="g1.watch">Stock that should sell first</dd></div>
+          </dl>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1778746466456-014abbd640d0?w=900&amp;q=80" alt="Mud crab with its claws tied, in a water tank" loading="lazy" data-i18n-alt="g2.alt">
+          <h3 data-i18n="g2.t">Live aquatic products</h3>
+          <dl>
+            <div><dt data-i18n="g.sold">Sold by</dt><dd data-i18n="g2.sold">Weight or piece</dd></div>
+            <div><dt data-i18n="g.tracked">Tracked by</dt><dd data-i18n="g2.tracked">Tank, count and weight</dd></div>
+            <div><dt data-i18n="g.watch">Watches for</dt><dd data-i18n="g2.watch">Losses between counts</dd></div>
+          </dl>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1789016863091-67e4dd9aa12f?w=900&amp;q=80" alt="Heaped trays of dried shrimp and small dried fish at a market" loading="lazy" data-i18n-alt="g3.alt">
+          <h3 data-i18n="g3.t">Dried seafood</h3>
+          <dl>
+            <div><dt data-i18n="g.sold">Sold by</dt><dd data-i18n="g3.sold">Pack or carton</dd></div>
+            <div><dt data-i18n="g.tracked">Tracked by</dt><dd data-i18n="g3.tracked">Grade, batch and packing date</dd></div>
+            <div><dt data-i18n="g.watch">Watches for</dt><dd data-i18n="g3.watch">Best-before dates and low stock</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SYSTEM ============ -->
+    <section class="system" id="system">
+      <div class="wrap">
+        <div class="intro">
+          <h2 data-i18n="sys.title">Inside the system</h2>
+          <p data-i18n="sys.lead">Choose a screen to see what staff work with. All names and figures are samples.</p>
+        </div>
+
+        <div class="tabs" role="tablist" data-i18n-label="sys.title" aria-label="Inside the system">
+          <button type="button" role="tab" id="t-today" aria-controls="p-today" aria-selected="true" data-i18n="tab.today">Today</button>
+          <button type="button" role="tab" id="t-stock" aria-controls="p-stock" aria-selected="false" tabindex="-1" data-i18n="tab.stock">Stock</button>
+          <button type="button" role="tab" id="t-counter" aria-controls="p-counter" aria-selected="false" tabindex="-1" data-i18n="tab.counter">Retail counter</button>
+          <button type="button" role="tab" id="t-order" aria-controls="p-order" aria-selected="false" tabindex="-1" data-i18n="tab.order">Wholesale order</button>
+        </div>
+
+        <!-- Today -->
+        <div class="panel" role="tabpanel" id="p-today" aria-labelledby="t-today" tabindex="0">
+          <p class="explain" data-i18n="today.explain">The first screen of the day lists what needs a decision, then shows sales from both sides of the business.</p>
+          <div class="screen today">
+            <div>
+              <h3 data-i18n="today.need">Needs attention</h3>
+              <ul class="alerts">
+                <li><b class="flag red" data-i18n="flag.first">Sell first</b><span data-i18n="al.squid">Squid, 18.2 kg, arrived yesterday</span></li>
+                <li><b class="flag amber" data-i18n="flag.low">Low stock</b><span data-i18n="al.shrimp">Dried shrimp, 8 packs left</span></li>
+                <li><b class="flag amber" data-i18n="flag.low">Low stock</b><span data-i18n="al.fish">Tenggiri, 9.5 kg left</span></li>
+                <li><b class="flag blue" data-i18n="flag.deliver">Deliver</b><span data-i18n="al.deliver">3 wholesale orders for tomorrow, 07:00</span></li>
+                <li><b class="flag blue" data-i18n="flag.due">Due</b><span data-i18n="al.due">1 wholesale invoice due today</span></li>
+              </ul>
+            </div>
+            <div>
+              <h3 data-i18n="today.sales">Sales today (RM)</h3>
+              <div class="scroll"><table>
+                <thead><tr><th></th><th class="n" data-i18n="board.retail">Retail</th><th class="n" data-i18n="board.wholesale">Wholesale</th><th class="n" data-i18n="c.total">Total</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row" data-i18n="k.fresh">Fresh</th><td class="n">1,486.20</td><td class="n">4,310.50</td><td class="n">5,796.70</td></tr>
+                  <tr><th scope="row" data-i18n="k.live">Live</th><td class="n">412.00</td><td class="n">960.00</td><td class="n">1,372.00</td></tr>
+                  <tr><th scope="row" data-i18n="k.dried">Dried</th><td class="n">638.00</td><td class="n">2,050.00</td><td class="n">2,688.00</td></tr>
+                </tbody>
+                <tfoot><tr><th scope="row" data-i18n="c.total">Total</th><td class="n">2,536.20</td><td class="n">7,320.50</td><td class="n">9,856.70</td></tr></tfoot>
+              </table></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stock -->
+        <div class="panel" role="tabpanel" id="p-stock" aria-labelledby="t-stock" tabindex="0" hidden>
+          <p class="explain" data-i18n="stock.explain">Every item shows its quantity, its age and both prices. The system flags what to sell first and what to buy next.</p>
+          <div class="screen">
+            <div class="scroll" tabindex="0" role="group" data-i18n-label="tab.stock" aria-label="Stock"><table class="stock">
+              <thead><tr><th data-i18n="c.item">Item</th><th data-i18n="c.kind">Kind</th><th class="n" data-i18n="c.instock">In stock</th><th data-i18n="c.age">Arrived or packed</th><th class="n" data-i18n="c.retail">Retail (RM)</th><th class="n" data-i18n="c.wholesale">Wholesale (RM)</th><th data-i18n="c.status">Status</th></tr></thead>
+              <tbody>
+                <tr><th scope="row" data-i18n="i.fish">Tenggiri</th><td data-i18n="k.fresh">Fresh</td><td class="n">9.5 kg</td><td data-i18n="d.today1">Today, 05:40</td><td class="n">38.00/kg</td><td class="n">31.50/kg</td><td><b class="flag amber" data-i18n="flag.low">Low stock</b></td></tr>
+                <tr><th scope="row" data-i18n="i.prawn">White prawns</th><td data-i18n="k.fresh">Fresh</td><td class="n">42.0 kg</td><td data-i18n="d.today1">Today, 05:40</td><td class="n">46.00/kg</td><td class="n">39.00/kg</td><td><b class="flag green" data-i18n="flag.ok">In stock</b></td></tr>
+                <tr><th scope="row" data-i18n="i.squid">Squid</th><td data-i18n="k.fresh">Fresh</td><td class="n">18.2 kg</td><td data-i18n="d.yest">Yesterday, 06:10</td><td class="n">28.00/kg</td><td class="n">23.00/kg</td><td><b class="flag red" data-i18n="flag.first">Sell first</b></td></tr>
+                <tr><th scope="row" data-i18n="i.crab">Mud crab</th><td data-i18n="k.live">Live</td><td class="n" data-i18n="q.crab">36 pcs, 14.4 kg</td><td data-i18n="d.tank">Today, tank 2</td><td class="n">58.00/kg</td><td class="n">50.00/kg</td><td><b class="flag green" data-i18n="flag.ok">In stock</b></td></tr>
+                <tr><th scope="row" data-i18n="i.bilis">Dried anchovies, grade A</th><td data-i18n="k.dried">Dried</td><td class="n">32.0 kg</td><td data-i18n="d.pack1">Packed 2 Dec</td><td class="n" data-i18n="p.bilis1">24.00/500 g</td><td class="n" data-i18n="p.bilis2">410.00/10 kg</td><td><b class="flag green" data-i18n="flag.ok">In stock</b></td></tr>
+                <tr><th scope="row" data-i18n="i.shrimp">Dried shrimp, grade B</th><td data-i18n="k.dried">Dried</td><td class="n" data-i18n="q.shrimp">8 packs</td><td data-i18n="d.pack2">Packed 18 Nov</td><td class="n">19.00/250 g</td><td class="n">620.00/10 kg</td><td><b class="flag amber" data-i18n="flag.low">Low stock</b></td></tr>
+              </tbody>
+            </table></div>
+          </div>
+        </div>
+
+        <!-- Counter -->
+        <div class="panel" role="tabpanel" id="p-counter" aria-labelledby="t-counter" tabindex="0" hidden>
+          <p class="explain" data-i18n="counter.explain">Staff put the fish on the scale and the weight goes straight onto the receipt. Packed goods are added by quantity.</p>
+          <div class="screen counter">
+            <div class="scale">
+              <p data-i18n="counter.onscale">On the scale: tenggiri</p>
+              <p class="reading">1.350<span>kg</span></p>
+              <dl>
+                <div><dt data-i18n="counter.price">Price per kg</dt><dd>RM 38.00</dd></div>
+                <div><dt data-i18n="c.amount">Amount</dt><dd>RM 51.30</dd></div>
+              </dl>
+            </div>
+            <div class="slip">
+              <h3 data-i18n="counter.receipt">Receipt</h3>
+              <ul>
+                <li><span><b data-i18n="i.fish">Tenggiri</b>1.350 kg × 38.00</span><span>51.30</span></li>
+                <li><span><b data-i18n="i.prawn">White prawns</b>0.800 kg × 46.00</span><span>36.80</span></li>
+                <li><span><b data-i18n="i.bilis">Dried anchovies, grade A</b><i data-i18n="counter.packs">2 packs × 24.00</i></span><span>48.00</span></li>
+              </ul>
+              <p class="sum"><span data-i18n="c.total">Total</span><span>RM 136.10</span></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wholesale -->
+        <div class="panel" role="tabpanel" id="p-order" aria-labelledby="t-order" tabindex="0" hidden>
+          <p class="explain" data-i18n="order.explain">Whole fish never weigh exactly what was ordered. The order records the weight that was picked, and the invoice uses that figure.</p>
+          <div class="screen">
+            <div class="order-head">
+              <div><h3 data-i18n="order.customer">Sample Restaurant</h3><p data-i18n="order.meta">Wholesale price list, 14-day terms. Delivery tomorrow, 07:00.</p></div>
+              <ol class="steps">
+                <li class="done" data-i18n="order.s1">Confirmed</li><li class="now" aria-current="step" data-i18n="order.s2">Picked</li><li data-i18n="order.s3">Delivered</li><li data-i18n="order.s4">Paid</li>
+              </ol>
+            </div>
+            <div class="scroll" tabindex="0" role="group" data-i18n-label="tab.order" aria-label="Wholesale order"><table>
+              <thead><tr><th data-i18n="c.item">Item</th><th class="n" data-i18n="c.ordered">Ordered</th><th class="n" data-i18n="c.picked">Picked</th><th class="n" data-i18n="c.price">Price (RM)</th><th class="n" data-i18n="c.amountrm">Amount (RM)</th></tr></thead>
+              <tbody>
+                <tr><th scope="row" data-i18n="i.fish">Tenggiri</th><td class="n">20.0 kg</td><td class="n"><mark>20.4 kg</mark></td><td class="n">31.50</td><td class="n">642.60</td></tr>
+                <tr><th scope="row" data-i18n="i.prawn">White prawns</th><td class="n">15.0 kg</td><td class="n"><mark>14.8 kg</mark></td><td class="n">39.00</td><td class="n">577.20</td></tr>
+                <tr><th scope="row" data-i18n="i.bilis">Dried anchovies, grade A</th><td class="n" data-i18n="q.carton">2 cartons</td><td class="n" data-i18n="q.carton">2 cartons</td><td class="n">410.00</td><td class="n">820.00</td></tr>
+              </tbody>
+              <tfoot><tr><th scope="row" colspan="4" data-i18n="c.total">Total</th><td class="n">2,039.80</td></tr></tfoot>
+            </table></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHANNELS ============ -->
+    <section class="wrap section" id="channels">
+      <div class="intro">
+        <h2 data-i18n="ch.title">One batch, two kinds of customer</h2>
+        <p data-i18n="ch.lead">A 120 kg delivery of tenggiri is entered once. The counter and the wholesale side draw from the same stock, so the same fish is not sold twice.</p>
+      </div>
+
+      <figure class="batch">
+        <div class="bar">
+          <div class="b-whole" style="flex:72"><b>72.0 kg</b><span data-i18n="board.wholesale">Wholesale</span></div>
+          <div class="b-retail" style="flex:38.5"><b>38.5 kg</b><span data-i18n="board.retail">Retail</span></div>
+          <div class="b-left" style="flex:9.5"><b>9.5 kg</b><span data-i18n="ch.left">Left</span></div>
+        </div>
+        <figcaption data-i18n="ch.caption">Where one 120.0 kg batch went by the end of the day. Sample figures.</figcaption>
+      </figure>
+
+      <table class="compare">
+        <thead><tr><td></td><th scope="col" data-i18n="board.retail">Retail</th><th scope="col" data-i18n="board.wholesale">Wholesale</th></tr></thead>
+        <tbody>
+          <tr><th scope="row" data-i18n="ch.price">Price</th><td data-i18n="ch.price.r">Counter price per kg or pack</td><td data-i18n="ch.price.w">Customer price list, per kg or carton</td></tr>
+          <tr><th scope="row" data-i18n="ch.qty">Quantity</th><td data-i18n="ch.qty.r">Weighed in front of the customer</td><td data-i18n="ch.qty.w">Ordered first, then recorded at picked weight</td></tr>
+          <tr><th scope="row" data-i18n="ch.pay">Payment</th><td data-i18n="ch.pay.r">On the spot</td><td data-i18n="ch.pay.w">On agreed terms, with due dates tracked</td></tr>
+          <tr><th scope="row" data-i18n="ch.doc">Document</th><td data-i18n="ch.doc.r">Receipt</td><td data-i18n="ch.doc.w">Delivery order and invoice</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============ COMPANY ============ -->
+    <section class="company" id="company">
+      <div class="wrap company-grid">
+        <div>
+          <h2 data-i18n="co.title">Company and contact</h2>
+          <p data-i18n="co.text">Biru Pangkor Enterprise is a Malaysian business registered in Jasin, Melaka. We focus on sales and supply management for seafood, aquatic products and dried goods.</p>
+          <!-- Shown automatically once EMAIL is filled in at the top of js/main.js -->
+          <a class="button" id="mail" hidden></a>
+        </div>
+        <dl>
+          <div><dt data-i18n="co.name">Business name</dt><dd><b>BIRU PANGKOR ENTERPRISE</b></dd></div>
+          <div><dt data-i18n="co.reg">SSM registration no.</dt><dd><b>202603289488 (JR0197402-K)</b></dd></div>
+          <div><dt data-i18n="co.type">Business type</dt><dd data-i18n="co.type.v">Sole proprietorship</dd></div>
+          <div><dt data-i18n="co.date">Registered</dt><dd data-i18n="co.date.v">29 October 2026</dd></div>
+          <div><dt data-i18n="co.addr">Address</dt><dd>JC 5142, Jalan Mayang Lestari 1, Taman Mayang Lestari, Lipat Kajang, 77000 Jasin, Melaka, Malaysia<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Jalan+Mayang+Lestari+1+Taman+Mayang+Lestari+77000+Jasin+Melaka" target="_blank" rel="noopener noreferrer" data-i18n="co.map">Open in Google Maps</a></dd></div>
+          <div><dt data-i18n="co.web">Website</dt><dd>birupangkor.com</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Biru Pangkor Enterprise, 202603289488 (JR0197402-K)</p>
+      <a href="#top" data-i18n="ft.top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
