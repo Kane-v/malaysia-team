@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vaani Ramakrisnan | Software, security reviews and automation for SMEs</title>
+  <meta name="description" content="Independent studio in Jerantut, Pahang. Custom systems and portals, defensive security reviews, and workflow automation for small and medium businesses in Malaysia.">
+  <link rel="canonical" href="https://vaaniramakrisnan.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vaani Ramakrisnan">
+  <meta property="og:description" content="Software, security reviews and automation for small businesses in Malaysia.">
+  <meta property="og:url" content="https://vaaniramakrisnan.com/">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&amp;family=Public+Sans:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Vaani Ramakrisnan",
+    "legalName": "VAANI A/P RAMAKRISNAN",
+    "url": "https://vaaniramakrisnan.com",
+    "email": "contact@vaaniramakrisnan.com",
+    "foundingDate": "2020",
+    "identifier": "202003277052 (CT0078664-X)",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Jerantut",
+      "addressRegion": "Pahang",
+      "postalCode": "27000",
+      "addressCountry": "MY"
+    },
+    "areaServed": "MY"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="wrap site-header">
+    <a class="brand" href="#top">Vaani Ramakrisnan</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#projects">How projects run</a>
+      <a href="#business">Business details</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO: one job, three kinds of work ============ -->
+    <section class="wrap hero" id="top">
+      <div class="hero-text">
+        <h1>Software, security reviews and automation for small businesses</h1>
+        <p>An independent studio in Jerantut, Pahang, working with small and medium businesses across Malaysia.</p>
+        <a class="button" href="mailto:contact@vaaniramakrisnan.com">Email the studio</a>
+      </div>
+
+      <figure class="job">
+        <div class="job-grid">
+          <div class="cell head"><b>Job 214</b><span>Aircon service</span><i class="state">Completed</i></div>
+
+          <div class="cell"><span>Booking</span><b>Made online, 14 Dec, 10:30</b></div>
+          <p class="pen"><b>Built</b> A customer portal takes the booking and opens the job.</p>
+
+          <div class="cell"><span>Customer address</span><b>Shown to the assigned technician</b></div>
+          <p class="pen"><b>Reviewed</b> Other staff accounts cannot open it.</p>
+
+          <div class="cell"><span>Parts used</span><b>1 capacitor, 6 left in stock</b></div>
+
+          <div class="cell last"><span>Invoice</span><b>INV-1044 drafted, RM 380.00</b></div>
+          <p class="pen"><b>Automated</b> Closing the job drafts the invoice.</p>
+        </div>
+        <figcaption>Example of one job passing through all three kinds of work.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="wrap">
+        <h2>Services</h2>
+
+        <article class="service">
+          <div>
+            <h3>Custom SME systems and portals</h3>
+            <p>Internal tools and customer-facing portals built around the way your business already works, in place of shared spreadsheets and chat messages.</p>
+          </div>
+          <dl class="kinds">
+            <div><dt>Customer portals</dt><dd>Customers check orders, documents and requests themselves.</dd></div>
+            <div><dt>Job tickets and bookings</dt><dd>Each request has an owner, a date and a status.</dd></div>
+            <div><dt>Purchasing, sales and stock</dt><dd>What came in, what went out and what is left.</dd></div>
+            <div><dt>Admin back offices</dt><dd>Staff accounts, approvals and records in one place.</dd></div>
+          </dl>
+        </article>
+
+        <article class="service">
+          <div>
+            <h3>Defensive application security and hardening</h3>
+            <p>A review of the systems you own, with each finding explained in plain language and a fix you can apply.</p>
+            <ul class="covers">
+              <li>Code and configuration</li>
+              <li>Known vulnerabilities in dependencies</li>
+              <li>User permissions</li>
+              <li>Basic cloud security settings</li>
+            </ul>
+            <p class="limit">Reviews are done only with written permission from the system's owner. Penetration testing is not included.</p>
+          </div>
+          <figure>
+            <div class="diff" role="group" aria-label="Example configuration change from a review">
+              <p class="file">storage settings</p>
+              <p><code>customer-files:</code></p>
+              <p class="del"><code>public_read: true</code></p>
+              <p class="add"><code>public_read: false</code></p>
+              <p class="pen">Anyone with the link could open a customer's file.</p>
+              <p><code>report-job:</code></p>
+              <p class="del"><code>role: admin</code></p>
+              <p class="add"><code>role: invoice-reader</code></p>
+              <p class="pen">The report only needs to read invoices.</p>
+            </div>
+            <figcaption>Example of two findings and their fixes.</figcaption>
+          </figure>
+        </article>
+
+        <article class="service">
+          <div>
+            <h3>Workflow and compliance automation</h3>
+            <p>Scripts and small tools that take over repeated paperwork and leave the exceptions for a person to decide.</p>
+            <ul class="covers">
+              <li>Scheduled reports</li>
+              <li>Billing and reconciliation scripts</li>
+              <li>Compliance workflow tools for Malaysian SMEs</li>
+            </ul>
+          </div>
+          <figure>
+            <div class="scroll" tabindex="0" role="group" aria-label="Example reconciliation"><table>
+              <thead><tr><th>Invoice</th><th class="n">Billed (RM)</th><th class="n">Received (RM)</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">INV-1041</th><td class="n">1,280.00</td><td class="n">1,280.00</td><td>Matched</td></tr>
+                <tr><th scope="row">INV-1042</th><td class="n">640.50</td><td class="n">640.50</td><td>Matched</td></tr>
+                <tr class="check"><th scope="row">INV-1043</th><td class="n">2,150.00</td><td class="n">2,100.00</td><td>RM 50.00 short</td></tr>
+                <tr class="check"><th scope="row">INV-1044</th><td class="n">380.00</td><td class="n">0.00</td><td>Not paid yet</td></tr>
+              </tbody>
+            </table></div>
+            <figcaption>Example of invoices checked against a bank statement. Two rows need a person.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="wrap projects" id="projects">
+      <h2>How projects run</h2>
+      <ol>
+        <li><h3>Describe the problem</h3><p>Send an email about what takes too long, breaks or worries you. No technical detail is needed.</p></li>
+        <li><h3>Agree the scope</h3><p>You receive a written scope, price and timeline before any work starts.</p></li>
+        <li><h3>Build or review</h3><p>Work is shown as it progresses, so changes can be made early.</p></li>
+        <li><h3>Hand over</h3><p>You receive the system or report, with notes your team can follow.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ BUSINESS + CONTACT ============ -->
+    <section class="business" id="business">
+      <div class="wrap business-grid">
+        <div>
+          <h2>Start with an email</h2>
+          <p>Say what your business does and what you would like to change.</p>
+          <a class="mail" href="mailto:contact@vaaniramakrisnan.com">contact@<wbr>vaaniramakrisnan.com</a>
+        </div>
+        <div>
+          <h3>Business details</h3>
+          <dl>
+            <div><dt>Registered name</dt><dd>VAANI A/P RAMAKRISNAN</dd></div>
+            <div><dt>SSM registration no.</dt><dd>202003277052 (CT0078664-X)</dd></div>
+            <div><dt>Business type</dt><dd>Sole proprietorship, registered under the Registration of Businesses Act 1956</dd></div>
+            <div><dt>Established</dt><dd>2020</dd></div>
+            <div><dt>Location</dt><dd>Jerantut, Pahang, Malaysia</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p>© 2026 VAANI A/P RAMAKRISNAN, 202003277052 (CT0078664-X)</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
