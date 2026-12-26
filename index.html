@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aura Tosuau Care | Personal care, refilled on time</title>
+  <meta name="description" content="Personal care, botanical wash and home wellness from Ayer Keroh, Melaka, delivered across Malaysia with a refill plan that follows how fast you use it.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aura Tosuau Care">
+  <meta property="og:description" content="Everyday care, refilled before it runs out.">
+  <meta name="theme-color" content="#cfe0d8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Belleza&amp;family=Albert+Sans:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Aura Tosuau Care",
+    "legalName": "AURA TOSUAU CARE ENTERPRISE",
+    "identifier": "202603180292 (IP0628680-V)",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No 502J, Lorong Utama 4, Taman Ayer Keroh Height",
+      "addressLocality": "Ayer Keroh",
+      "addressRegion": "Melaka",
+      "postalCode": "75450",
+      "addressCountry": "MY"
+    },
+    "areaServed": "MY"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top"><div class="wrap header-row">
+      <a class="brand" href="#top">Aura Tosuau Care</a>
+      <nav aria-label="Main">
+        <a href="#range">Range</a>
+        <a href="#plants">Plants</a>
+        <a href="#membership">Membership</a>
+        <a href="#store">Store</a>
+        <a href="#company">Company</a>
+      </nav>
+  </div></header>
+
+  <main id="main">
+      <!-- ============ HERO + REFILL PLANNER ============ -->
+      <section class="hero-ground"><div class="wrap hero">
+        <div class="hero-text">
+          <h1>Everyday care, refilled before it runs out</h1>
+          <p>Personal care, botanical wash and home wellness from Ayer Keroh, Melaka, sent to homes across Malaysia.</p>
+          <a class="button" href="#membership">See how refills work</a>
+        </div>
+
+        <div class="vessel">
+          <svg viewBox="0 0 260 600" role="img" aria-labelledby="bottle-title">
+            <title id="bottle-title">Pump bottle showing how much is left after one week</title>
+            <defs>
+              <clipPath id="inside"><path d="M46 206c0-22 16-34 36-34h96c20 0 36 12 36 34v336c0 18-13 30-30 30H76c-17 0-30-12-30-30Z"/></clipPath>
+              <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".16" stop-color="#fff" stop-opacity=".08"/><stop offset=".82" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#2b1527" stop-opacity=".12"/></linearGradient>
+            </defs>
+            <ellipse cx="130" cy="579" rx="96" ry="9" fill="#2b1527" opacity=".16"/>
+            <path d="M118 128V62h24v66M118 62V44c0-8 6-14 14-14h54c9 0 16 7 16 16v14h-16V52h-44v10Z" fill="#2b1527"/>
+            <rect x="92" y="126" width="76" height="48" rx="6" fill="#2b1527"/>
+            <path d="M46 206c0-22 16-34 36-34h96c20 0 36 12 36 34v336c0 18-13 30-30 30H76c-17 0-30-12-30-30Z" fill="#fff" fill-opacity=".62"/>
+            <path d="M130 174V556" stroke="#2b1527" stroke-opacity=".28" stroke-width="7"/>
+            <g clip-path="url(#inside)"><rect id="liquid" x="40" y="192" width="180" height="384" fill="#5f9683" fill-opacity=".72"/></g>
+            <path d="M46 206c0-22 16-34 36-34h96c20 0 36 12 36 34v336c0 18-13 30-30 30H76c-17 0-30-12-30-30Z" fill="url(#shine)" stroke="#fff" stroke-width="2.5"/>
+            <rect x="72" y="330" width="116" height="132" rx="2" fill="#fff"/>
+            <text x="130" y="378" text-anchor="middle" class="l1">Aura</text>
+            <text x="130" y="406" text-anchor="middle" class="l1">Tosuau</text>
+            <text x="130" y="438" text-anchor="middle" class="l2">Care</text>
+          </svg>
+          <p class="level"><b id="left">55%</b> left after one week</p>
+        </div>
+
+        <form class="planner" id="planner">
+          <h2>How long will a bottle last?</h2>
+          <fieldset>
+            <legend>Bottle</legend>
+            <div class="choices">
+              <label><input type="radio" name="size" value="300"><span>300 ml</span></label>
+              <label><input type="radio" name="size" value="500" checked><span>500 ml</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="people">People at home</label><output id="people-out" for="people">2</output>
+            <input type="range" id="people" name="people" min="1" max="6" step="1" value="2">
+          </div>
+          <fieldset>
+            <legend>Washes a day, each</legend>
+            <div class="choices">
+              <label><input type="radio" name="washes" value="1"><span>1</span></label>
+              <label><input type="radio" name="washes" value="2" checked><span>2</span></label>
+              <label><input type="radio" name="washes" value="3"><span>3</span></label>
+            </div>
+          </fieldset>
+          <div class="answer" aria-live="polite">
+            <p class="days"><span id="days">15</span> <span id="unit">days</span></p>
+            <p id="when">Two bottles cover a month.</p>
+          </div>
+          <p class="basis">Based on 8 ml per wash. Your own use may differ.</p>
+        </form>
+      </div></section>
+
+      <!-- ============ RANGE ============ -->
+      <section class="wrap section" id="range">
+        <h2>Three parts of a daily routine</h2>
+        <div class="range">
+          <article class="r-main">
+            <img src="https://images.unsplash.com/photo-1709315610156-fda8311ee3e4?w=1300&amp;q=80" alt="Hand working up lather on skin in a bath" loading="lazy">
+            <div><h3>Personal care</h3><p>Body wash, hand wash and everyday skin comfort. These are the bottles that empty first, so they are the ones we plan refills around.</p></div>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1508759073847-9ca702cec7d2?w=1000&amp;q=80" alt="Open palm holding soft foam" loading="lazy">
+            <div><h3>Botanical wash</h3><p>Hair and body washes built around familiar plant scents, chosen to feel light in a humid climate.</p></div>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1760722974657-f64bce2f9cc5?w=1000&amp;q=80" alt="Folded white towels in evening sunlight" loading="lazy">
+            <div><h3>Home wellness</h3><p>Simple things for bathing, resting and looking after family at home.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ PLANTS ============ -->
+      <section class="plants" id="plants">
+        <div class="wrap plants-head">
+          <h2>Plants with a long history in the wash</h2>
+          <p>Three that many Malaysian households already know.</p>
+        </div>
+        <div class="plant-row">
+          <article style="background-image:url('https://images.unsplash.com/photo-1709606482839-b72012022a75?w=1100&amp;q=80')">
+            <h3>Limau purut</h3><p>Makrut lime. The rind and leaves carry a sharp, clean scent, and the fruit has long been used at home as a hair rinse.</p>
+          </article>
+          <article style="background-image:url('https://images.unsplash.com/photo-1788228934500-0a73b2d0ccf4?w=1100&amp;q=80')">
+            <h3>Serai</h3><p>Lemongrass. Fresh and lightly citrus, it is often steeped in warm water for a bath.</p>
+          </article>
+          <article style="background-image:url('https://images.unsplash.com/photo-1622397178204-cd98013590a1?w=1100&amp;q=80')">
+            <h3>Bunga raya</h3><p>Hibiscus, the national flower. Crushed leaves turn slippery in water, a traditional way to wash hair.</p>
+          </article>
+        </div>
+        <p class="wrap plants-note">These are notes about the plants, not an ingredient list. Each product states its own ingredients on the label.</p>
+      </section>
+
+      <!-- ============ MEMBERSHIP ============ -->
+      <section class="wrap section" id="membership">
+        <div class="split-head">
+          <h2>Membership that follows your bottle</h2>
+          <p>Fixed monthly orders often arrive too early or too late. Ours are timed from what you bought and how quickly your home uses it.</p>
+        </div>
+        <div class="member">
+          <ol class="steps">
+            <li><h3>Tell us your routine</h3><p>Bottle size, people and washes a day, as in the planner above.</p></li>
+            <li><h3>Get a reminder first</h3><p>We write before each refill is packed, so nothing arrives as a surprise.</p></li>
+            <li><h3>Change it any time</h3><p>Bring it forward, push it back, swap an item or skip.</p></li>
+            <li><h3>The timing improves</h3><p>Every change you make adjusts the date of the next refill.</p></li>
+          </ol>
+          <figure>
+            <div class="card">
+              <p class="card-top">Next refill</p>
+              <p class="card-date">Thursday 7 January</p>
+              <ul>
+                <li><span>Body wash, 500 ml</span><b>2</b></li>
+                <li><span>Hand wash, 300 ml</span><b>1</b></li>
+              </ul>
+              <div class="track" aria-hidden="true"><i style="width:53%"></i></div>
+              <p>About 8 days left in your current bottle</p>
+              <p class="options"><span>Send sooner</span><span>Delay a week</span><span>Skip</span></p>
+            </div>
+            <figcaption>Example of a member's refill page.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ STORE SYSTEMS ============ -->
+      <section class="store" id="store">
+        <div class="wrap">
+          <div class="split-head">
+            <h2>We built the store too</h2>
+            <p>Shop, refills and stock run on our own software, so a bottle can be followed from its batch to your door.</p>
+          </div>
+          <dl class="systems">
+            <div><dt>Online store</dt><dd>Products, ingredients, directions and checkout in one place, made for phones first.</dd></div>
+            <div><dt>Refill planning</dt><dd>Member routines, reminders, changes and repeat orders.</dd></div>
+            <div><dt>Batches and delivery</dt><dd>Stock by batch and best-before date, with the parcel each bottle left in.</dd></div>
+          </dl>
+          <figure>
+            <div class="scroll" tabindex="0" role="group" aria-label="Example batch record"><table>
+              <caption>Batch AT-0711, body wash 500 ml, best before June 2028</caption>
+              <thead><tr><th>Order</th><th>Type</th><th class="n">Bottles</th><th>Sent to</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">2417</th><td>Member refill</td><td class="n">2</td><td>Johor Bahru</td><td>Delivered</td></tr>
+                <tr><th scope="row">2420</th><td>First order</td><td class="n">1</td><td>Ipoh</td><td>With courier</td></tr>
+                <tr><th scope="row">2423</th><td>Member refill</td><td class="n">2</td><td>Kuching</td><td>Packing</td></tr>
+              </tbody>
+            </table></div>
+            <figcaption>Example data. If one batch has a problem, these are the only customers we need to contact.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ LABELS ============ -->
+      <section class="wrap section labels">
+        <h2>What belongs on every label</h2>
+        <div>
+          <ul>
+            <li>Full ingredient list</li>
+            <li>Batch number</li>
+            <li>Best-before date</li>
+            <li>Directions for use</li>
+            <li>Advice to patch test before first use</li>
+          </ul>
+          <p>Our products are for everyday care and comfort. They are not medicine and are not meant to treat a condition. If your skin reacts, stop using the product and speak to a doctor or pharmacist.</p>
+        </div>
+      </section>
+
+      <!-- ============ COMPANY ============ -->
+      <section class="company" id="company">
+        <div class="wrap company-grid">
+          <div>
+            <h2>Based in Ayer Keroh, serving all of Malaysia</h2>
+            <!-- Shown automatically once EMAIL is filled in at the top of js/main.js -->
+            <a class="button" id="mail" hidden></a>
+          </div>
+          <dl>
+            <div><dt>Registered name</dt><dd>AURA TOSUAU CARE ENTERPRISE</dd></div>
+            <div><dt>Registration no.</dt><dd>202603180292 (IP0628680-V)</dd></div>
+            <div><dt>Registered under</dt><dd>Registration of Businesses Act 1956, Malaysia</dd></div>
+            <div><dt>Address</dt><dd>No 502J, Lorong Utama 4, Taman Ayer Keroh Height, 75450 Ayer Keroh, Melaka</dd></div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Aura Tosuau Care Enterprise, 202603180292 (IP0628680-V)</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
